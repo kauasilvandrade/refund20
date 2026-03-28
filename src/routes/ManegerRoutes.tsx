@@ -6,7 +6,7 @@ import { NotFound } from "../pages/NotFound";
 import { AppLayout } from "../components/AppLayout";
 import { Refund } from "../pages/Refund";
 
-export function ManegerRoutes() {
+export function ManagerRoutes() {
   return (
     <Routes>
       <Route path="/" element={<AppLayout />}>
